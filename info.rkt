@@ -1,5 +1,7 @@
 #lang info
 
+(define name "uds")
+
 (define version "0.1")
 ;; Multi-collection package shape: the collection is the `uds/` subdirectory.
 ;; `collection 'multi` is the standard declaration for this layout.
