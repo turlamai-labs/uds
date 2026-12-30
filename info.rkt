@@ -15,4 +15,4 @@
 (define pkg-authors '("turlamai"))
 (define license 'MIT)
 ;; Loading the scribblings as a "test" produces no tests and noise; skip it.
-(define test-omit-paths '("uds/scribblings"))
+(define test-omit-paths '("uds-doc/scribblings"))

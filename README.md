@@ -75,7 +75,7 @@ Diagnostic trouble codes:
 
 ## API documentation and development
 
-The [Scribble API reference](uds/scribblings/uds.scrbl) specifies request and
+The [Scribble API reference](uds-doc/scribblings/uds.scrbl) specifies request and
 response records, DTCs and error conditions. In particular,
 `session-control-response` accepts a **five-byte record**: the echoed session
 sub-function plus four timing bytes. `response-parse` stores that echoed

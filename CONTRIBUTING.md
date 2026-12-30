@@ -26,7 +26,7 @@ The CI workflow runs the equivalent checks on Linux, macOS, and Windows. The off
 3. Test round trips only alongside independent golden vectors, so an encoder and decoder cannot validate one another's identical mistake.
 4. Update the Scribble API reference for new exports, contracts, byte ordering, units, exceptions and limitations. Update README and `uds/examples/quickstart.rkt` only if the public workflow changes.
 5. Review interoperability with the separately published `isotp` and `obd2` packages for changes in shared assumptions or module paths.
-6. Keep generated files out of commits. In particular, `uds/doc/` and `compiled/` are build outputs. The source of the public manual is `uds/scribblings/uds.scrbl`.
+6. Keep generated files out of commits. In particular, `uds-doc/doc/` and `compiled/` are build outputs. The source of the public manual is `uds-doc/scribblings/uds.scrbl`.
 
 ## Pull requests
 

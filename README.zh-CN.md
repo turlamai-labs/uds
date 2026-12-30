@@ -61,7 +61,7 @@ raco pkg install uds
 
 ## API 文档与开发验证
 
-[完整 Scribble API 手册](uds/scribblings/uds.scrbl)说明请求响应结构、
+[完整 Scribble API 手册](uds-doc/scribblings/uds.scrbl)说明请求响应结构、
 DTC 及错误条件。`session-control-response` 需要**五字节记录**：
 一字节回显的会话子功能加四字节 P2/P2* 时间参数。
 `response-parse` 会把子功能字节分开存放，调用时必须按上面的代码组合。

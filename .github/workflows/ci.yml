@@ -33,8 +33,8 @@ jobs:
       - name: Reject checked-in generated Scribble output
         shell: bash
         run: |
-          if git ls-files -- 'uds/doc/**' | grep -q .; then
-            echo "::error::Generated documentation under uds/doc/ must not be committed."
+          if git ls-files -- 'uds-doc/doc/**' | grep -q .; then
+            echo "::error::Generated documentation under uds-doc/doc/ must not be committed."
             exit 1
           fi
       - name: Install package
@@ -44,4 +44,7 @@ jobs:
       - name: Execute synthetic README quickstart
         run: racket uds/examples/quickstart.rkt
       - name: Build Scribble reference and check package dependencies
-        run: raco setup --check-pkg-deps -l uds
+        run: raco setup --check-pkg-deps -l uds uds-doc
+      - name: Render the manual from uds-doc/
+        shell: bash
+        run: raco scribble --htmls --dest "$(pwd)/uds-doc-render" uds-doc/scribblings/uds.scrbl
